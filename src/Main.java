@@ -1,9 +1,10 @@
 public class Main {
     public static void main(String[] args){
 
-        Food Lasagna = new Food("Lasagna",7.50, false);
-        Food Salad = new Food("Salad", 8.00,true);
-        System.out.println(Lasagna.getDescription());
+        Beverages Coca_Cola = new Beverages("Coca Cola",2.49, "Medium");
+        Beverages Apple_juice = new Beverages("Apple Juice", 2.39,"Small ");
+
+        System.out.println(Apple_juice.getDescription());
     }
 
 }
