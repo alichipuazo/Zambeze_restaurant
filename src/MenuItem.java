@@ -1,4 +1,4 @@
-public class MenuItem {
+public abstract class MenuItem {
     private String name;
     private double price;
 
@@ -14,4 +14,5 @@ public class MenuItem {
     public double getPrice() {
         return price;
     }
+    public abstract String getDescription();
 }

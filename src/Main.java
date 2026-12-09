@@ -1,6 +1,9 @@
 public class Main {
     public static void main(String[] args){
-        MenuItem lasagna = new MenuItem("Lasagna",7.50);
-        System.out.println(lasagna.getName() +  " costs " + lasagna.getPrice());
+
+        Food Lasagna = new Food("Lasagna",7.50, false);
+        Food Salad = new Food("Salad", 8.00,true);
+        System.out.println(Lasagna.getDescription());
     }
+
 }
