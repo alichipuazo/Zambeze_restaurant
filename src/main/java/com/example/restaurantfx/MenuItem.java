@@ -17,4 +17,9 @@ public abstract class MenuItem {
         return price;
     }
     public abstract String getDescription();
+
+    @Override
+    public String toString() {
+        return getDescription() + " - " + price;
+    }
 }
