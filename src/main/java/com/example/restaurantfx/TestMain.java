@@ -21,5 +21,14 @@ public class TestMain {
         } catch (InvalidOrder e) {
             System.out.println("Error: " + e.getMessage());
         }
+        ReceiptManager manager = new ReceiptManager();
+        try {
+            manager.saveReceipt(order, "receipts.txt");
+            for (String line : manager.loadReceipts("receipts.txt")){
+                System.out.println(line);
+            }
+        } catch (java.io.IOException e){
+            System.out.println("File error: " + e.getMessage());
+        }
     }
 }

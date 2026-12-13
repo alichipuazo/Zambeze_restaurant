@@ -38,6 +38,9 @@ public class Order implements Payable {
 
         paid = true;
     }
+    public ArrayList<MenuItem> getItems(){
+        return items;
+    }
 }
 
 
