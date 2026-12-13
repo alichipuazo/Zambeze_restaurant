@@ -3,7 +3,7 @@ package com.example.restaurantfx;
 import java.util.ArrayList;
 
 
-public class Order {
+public class Order implements Payable {
     private ArrayList<MenuItem> items;
     private boolean paid;
     public Order() {
@@ -11,7 +11,14 @@ public class Order {
         paid = false;
 
     }
-    public void addItem(MenuItem item) {
+    public void addItem(MenuItem item) throws InvalidOrder {
+        if (item == null) {
+            throw new InvalidOrder("It cannot be empty!");
+        }
+        if (paid){
+            throw new InvalidOrder("You cannot add items to a paid order.");
+        }
+
         items.add(item);
     }
     public double getTotal(){
@@ -21,10 +28,14 @@ public class Order {
         }
         return total;
     }
+    @Override
     public boolean isPaid(){
+
         return paid;
     }
+    @Override
     public void pay(){
+
         paid = true;
     }
 }
